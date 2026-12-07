@@ -1,11 +1,19 @@
-> **CultureReset fork of [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api).** A secure REST API and Model Context Protocol (MCP) server for your vault.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/coddingtonbear/obsidian-local-rest-api).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api)** (default branch `main`). Upstream describes itself as: A secure REST API and Model Context Protocol (MCP) server for your vault.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `532af35` (2026-10-06). Upstream `main` now has 14 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/coddingtonbear/obsidian-local-rest-api).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `ba1fcdc` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
